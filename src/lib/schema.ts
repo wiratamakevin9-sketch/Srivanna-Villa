@@ -27,7 +27,8 @@ export function lodgingBusinessSchema(locale: Locale, description: string) {
       addressRegion: site.address.region,
       addressCountry: "ID",
     },
-    ...(real ? { email: site.email, telephone: `+${site.whatsappNumber}`, sameAs: [site.instagram.url] } : {}),
+    ...(site.whatsappConfirmed ? { telephone: `+${site.whatsappNumber}` } : {}),
+    ...(real ? { email: site.email, sameAs: [site.instagram.url] } : {}),
   };
 }
 

@@ -6,8 +6,9 @@ export const site = {
   name: "Srivanna Villa",
   /** PLACEHOLDER: replace with the production domain. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com",
-  /** PLACEHOLDER: international format, digits only (e.g. 62812XXXXXXX). */
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "620000000000",
+  /** Owner-supplied number, international format, digits only (0812... -> 62812...). */
+  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "6281237554063",
+  whatsappConfirmed: true,
   /** PLACEHOLDER */
   email: "hello@example.com",
   /** PLACEHOLDER */
