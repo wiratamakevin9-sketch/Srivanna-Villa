@@ -50,14 +50,18 @@ export function Footer({
             <li>
               <a href={buildPhoneUrl()} className="hover:text-offwhite">{site.phoneDisplay}</a>
             </li>
-            <li>
-              <a href={`mailto:${site.email}`} className="hover:text-offwhite">{site.email}</a>
-            </li>
-            <li>
-              <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" className="hover:text-offwhite">
-                {f.instagram} @{site.instagram.handle}
-              </a>
-            </li>
+            {site.email && (
+              <li>
+                <a href={`mailto:${site.email}`} className="hover:text-offwhite">{site.email}</a>
+              </li>
+            )}
+            {site.instagram && (
+              <li>
+                <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" className="hover:text-offwhite">
+                  {f.instagram} @{site.instagram.handle}
+                </a>
+              </li>
+            )}
             <li>{addr}</li>
           </ul>
         </div>

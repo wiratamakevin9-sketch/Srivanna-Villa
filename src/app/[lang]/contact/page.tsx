@@ -27,8 +27,8 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
   const rows = [
     { icon: MessageCircle, label: t.whatsapp, value: t.whatsappCta, href: buildWhatsAppUrl(lang), external: true },
     { icon: Phone, label: t.phone, value: site.phoneDisplay, href: buildPhoneUrl() },
-    { icon: Mail, label: t.email, value: site.email, href: `mailto:${site.email}` },
-    { icon: Camera, label: t.instagram, value: `@${site.instagram.handle}`, href: site.instagram.url, external: true },
+    ...(site.email ? [{ icon: Mail, label: t.email, value: site.email, href: `mailto:${site.email}` }] : []),
+    ...(site.instagram ? [{ icon: Camera, label: t.instagram, value: `@${site.instagram.handle}`, href: site.instagram.url, external: true }] : []),
     { icon: MapPin, label: t.address, value: `${a.street}, ${a.locality}, ${a.region}, ${a.country}` },
   ];
   return (

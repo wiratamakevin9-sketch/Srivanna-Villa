@@ -10,7 +10,6 @@ const abs = (p: string) => new URL(p, site.url).toString();
  * structured data until real details replace them in content/site.ts.
  */
 export function lodgingBusinessSchema(locale: Locale, description: string) {
-  const real = !site.isPlaceholder;
   return {
     "@context": "https://schema.org",
     "@type": "LodgingBusiness",
@@ -28,7 +27,8 @@ export function lodgingBusinessSchema(locale: Locale, description: string) {
       addressCountry: "ID",
     },
     ...(site.whatsappConfirmed ? { telephone: `+${site.whatsappNumber}` } : {}),
-    ...(real ? { email: site.email, sameAs: [site.instagram.url] } : {}),
+    ...(site.email ? { email: site.email } : {}),
+    ...(site.instagram ? { sameAs: [site.instagram.url] } : {}),
   };
 }
 

@@ -11,10 +11,10 @@ export const site = {
   whatsappConfirmed: true,
   /** Phone number as shown on the site (same line as WhatsApp). */
   phoneDisplay: "0812-3755-4063",
-  /** PLACEHOLDER */
-  email: "hello@example.com",
-  /** PLACEHOLDER */
-  instagram: { handle: "srivanavilla", url: "https://www.instagram.com/srivanavilla/" },
+  /** Not available yet. Set a string to show it in the footer and on the contact page. */
+  email: null as string | null,
+  /** Not available yet. Set { handle, url } to show it. */
+  instagram: null as { handle: string; url: string } | null,
   address: {
     street: "Perumahan Pesona Dalung No. C.1, Jalan Pandu",
     locality: "Desa Dalung, Kuta Utara, Badung",
