@@ -36,7 +36,7 @@ export function Photo({
   if (src)
     return (
       <>
-        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className={`object-cover ${className}`} />
+        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} fetchPriority={priority ? "high" : undefined} className={`object-cover ${className}`} />
         {src.includes("/stock/") && (
           <span className={`eyebrow pointer-events-none absolute ${badge === "top" ? "top-3" : "bottom-3"} left-3 z-10 bg-charcoal/60 px-2 py-1 text-[0.6rem] text-offwhite`}>
             {label}
