@@ -1,4 +1,4 @@
-import { stock } from "@/content/stock";
+import { photos } from "@/content/photos";
 import { Photo } from "@/components/ui/Photo";
 import { Button } from "@/components/ui/Button";
 import { rich } from "@/lib/rich";
@@ -10,7 +10,7 @@ export function Hero({ locale, t, ph }: { locale: Locale; t: Dictionary["home"][
   return (
     <section className="relative isolate flex min-h-[100svh] items-end overflow-hidden bg-forest text-offwhite">
       <div className="settle absolute inset-0 -z-10">
-        <Photo src={stock.pavilion_a.src} alt={stock.pavilion_a.alt[locale]} tone="forest" label={ph} priority sizes="100vw" />
+        <Photo src={photos.exterior_night.src} alt={photos.exterior_night.alt[locale]} tone="forest" label={ph} priority sizes="100vw" />
       </div>
       <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-charcoal/85 via-charcoal/55 to-charcoal/60" />
       <div className="container-page pb-24 pt-40 lg:pb-32">

@@ -15,7 +15,7 @@ export const site = {
   instagram: { handle: "srivannavilla", url: "https://www.instagram.com/srivannavilla/" },
   address: {
     street: "Perumahan Pesona Dalung No. C.1, Jalan Pandu",
-    locality: "Desa Dalung",
+    locality: "Desa Dalung, Kuta Utara, Badung",
     region: "Bali",
     country: "Indonesia",
   },

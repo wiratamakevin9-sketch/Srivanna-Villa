@@ -1,4 +1,4 @@
-import { stock } from "@/content/stock";
+import { photos } from "@/content/photos";
 import { Photo } from "@/components/ui/Photo";
 import { ImageReveal } from "@/components/ui/ImageReveal";
 import { Reveal } from "@/components/ui/Reveal";
@@ -14,10 +14,10 @@ export function AboutIntro({ locale, t, ph }: { locale: Locale; t: Dictionary["h
       <div className="container-page grid items-center gap-14 lg:grid-cols-12 lg:gap-20">
         <div className="relative lg:col-span-7">
           <ImageReveal className="aspect-[4/5] sm:aspect-[5/6]">
-            <Photo src={stock.villa_entrance.src} alt={stock.villa_entrance.alt[locale]} tone="beige" label={ph} sizes="(min-width:1024px) 58vw, 100vw" />
+            <Photo src={photos.living_stairs.src} alt={photos.living_stairs.alt[locale]} tone="beige" label={ph} sizes="(min-width:1024px) 58vw, 100vw" />
           </ImageReveal>
           <ImageReveal className="absolute -bottom-10 right-4 hidden aspect-square w-[42%] border-[10px] border-offwhite sm:block lg:-right-10">
-            <Photo src={stock.pool_garden.src} alt={stock.pool_garden.alt[locale]} tone="forest" label={ph} sizes="25vw" />
+            <Photo src={photos.pool.src} alt={photos.pool.alt[locale]} tone="forest" label={ph} sizes="25vw" />
           </ImageReveal>
         </div>
         <Reveal className="lg:col-span-5">

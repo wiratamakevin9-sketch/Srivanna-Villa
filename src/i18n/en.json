@@ -46,13 +46,7 @@
   },
   "placeholder": {
     "image": "Temporary photo",
-    "notice": "Placeholder content. To be replaced with confirmed property information.",
-    "credits": "Photo credits",
-    "creditsTitle": "Temporary *photo* credits",
-    "creditsText": "Until Srivanna Villa's own photography is ready, this website uses openly licensed stock photos. They do not show Srivanna Villa. Each is credited below.",
-    "creditsSource": "Source",
-    "creditsLicense": "License",
-    "creditsBy": "Photo"
+    "notice": "Some details are still to be confirmed."
   },
   "home": {
     "hero": {
@@ -210,6 +204,14 @@
       {
         "q": "How many guests can stay?",
         "a": "Maximum capacity is set for each villa. Please ask our team to confirm for your group."
+      },
+      {
+        "q": "What comes with each villa?",
+        "a": "Each villa is fully furnished, with a private pool, two air conditioners (1.5 PK), a sofa, coffee table and TV, a fridge, water dispenser and kitchen, and a bedroom and rain-shower bathroom."
+      },
+      {
+        "q": "Is there parking?",
+        "a": "Yes. There is a large yard for vehicles, enclosed by a high, closed fence."
       }
     ],
     "enquire": "Enquire About This Villa",
@@ -247,28 +249,28 @@
       "label": "Experiences",
       "title": "Moments *Worth* Remembering.",
       "text": "A look at the rhythm of a stay at Srivanna. What is offered at each villa will be confirmed by our team.",
-      "notice": "Descriptions are general and will be updated once services and facilities are confirmed.",
+      "notice": "Based on the property catalog. Anything beyond what is listed is confirmed by our team.",
       "cta": "Ask Our Team",
       "items": [
         {
           "name": "Tropical Living",
-          "text": "Greenery, natural materials and a calm tropical setting."
+          "text": "Plants, natural stone and a private garden around the pool."
         },
         {
           "name": "Private Pool",
-          "text": "A place to cool off and unwind. Pool details are to be confirmed."
+          "text": "Your own pool and stone terrace, beside large glass windows."
         },
         {
           "name": "Comfortable Interiors",
-          "text": "Thoughtfully designed rooms made for rest."
+          "text": "A double-height living room with sofa, TV and teak details."
         },
         {
           "name": "Relaxation",
-          "text": "Slow mornings and quiet evenings, away from the rush."
+          "text": "An air-conditioned bedroom and a rain-shower bathroom, behind a closed private fence."
         },
         {
           "name": "Dining Experience",
-          "text": "Dining options are to be confirmed. Please ask our team."
+          "text": "A kitchen with fridge and water dispenser for easy meals at home."
         }
       ]
     },
@@ -309,6 +311,14 @@
         {
           "q": "What are the check-in and check-out times?",
           "a": "Our team will confirm check-in and check-out times when you enquire."
+        },
+        {
+          "q": "What comes with each villa?",
+          "a": "Each villa is fully furnished, with a private pool, two air conditioners (1.5 PK), a sofa, coffee table and TV, a fridge, water dispenser and kitchen, and a bedroom and rain-shower bathroom."
+        },
+        {
+          "q": "Is there parking?",
+          "a": "Yes. There is a large yard for vehicles, enclosed by a high, closed fence."
         },
         {
           "q": "How many guests can each villa host?",

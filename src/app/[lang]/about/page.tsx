@@ -4,7 +4,7 @@ import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { buildMetadata } from "@/lib/seo";
 import { localePath } from "@/lib/paths";
-import { stock } from "@/content/stock";
+import { photos } from "@/content/photos";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Photo } from "@/components/ui/Photo";
 import { ImageReveal } from "@/components/ui/ImageReveal";
@@ -31,7 +31,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
       <section className="section-pad">
         <div className="container-page grid items-center gap-14 lg:grid-cols-12 lg:gap-20">
           <ImageReveal className="aspect-[4/5] lg:col-span-6">
-            <Photo src={stock.bedroom_c.src} alt={stock.bedroom_c.alt[lang]} tone="beige" label={d.placeholder.image} sizes="(min-width:1024px) 50vw, 100vw" />
+            <Photo src={photos.exterior_night.src} alt={photos.exterior_night.alt[lang]} tone="beige" label={d.placeholder.image} sizes="(min-width:1024px) 50vw, 100vw" />
           </ImageReveal>
           <Reveal className="lg:col-span-6">
             <SectionHeading number="01" label={t.storyLabel} title={t.storyTitle} />

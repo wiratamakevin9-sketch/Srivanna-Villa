@@ -36,7 +36,7 @@ export function VillaCard({
           </div>
         </dl>
         <p className="mt-4 text-sm text-charcoal/75">
-          {villa.facilities.length ? villa.facilities.map((f) => f[locale]).join(" · ") : t.facilityTbc}
+          {villa.facilities.length ? villa.facilities.slice(0, 3).map((f) => f[locale]).join(" · ") : t.facilityTbc}
         </p>
         <div className="mt-auto flex flex-wrap gap-3 pt-6">
           <Button href={href} variant="outline" className="!px-5 !py-3">{t.view}</Button>

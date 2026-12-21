@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { buildMetadata } from "@/lib/seo";
-import { stock } from "@/content/stock";
+import { photos } from "@/content/photos";
 import { experienceImages } from "@/components/sections/ExperienceMosaic";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Photo } from "@/components/ui/Photo";
@@ -33,7 +33,7 @@ export default async function ExperiencesPage({ params }: PageProps<"/[lang]/exp
           {t.items.map((it, i) => (
             <li key={it.name} className="grid items-center gap-10 lg:grid-cols-12 lg:gap-20">
               <ImageReveal className={`aspect-[4/3] lg:col-span-7 ${i % 2 ? "lg:order-2" : ""}`}>
-                <Photo src={stock[experienceImages[i]].src} alt={`${it.name}: ${stock[experienceImages[i]].alt[lang]}`} tone={tones[i]} label={d.placeholder.image} sizes="(min-width:1024px) 58vw, 100vw" />
+                <Photo src={photos[experienceImages[i]].src} alt={`${it.name}: ${photos[experienceImages[i]].alt[lang]}`} tone={tones[i]} label={d.placeholder.image} sizes="(min-width:1024px) 58vw, 100vw" />
               </ImageReveal>
               <Reveal className="lg:col-span-5">
                 <p className="eyebrow text-gold-deep">{String(i + 1).padStart(2, "0")}</p>
