@@ -1,8 +1,8 @@
 {
   "meta": {
-    "siteName": "Srivanna Villa",
-    "defaultTitle": "Srivanna Villa | Villa Sewa Tahunan di Dalung, Bali",
-    "defaultDescription": "Villa privat siap huni untuk sewa tahunan di Dalung, Bali. Srivanna Villa menawarkan hunian tropis modern dengan kolam renang pribadi."
+    "siteName": "Srivana Villa",
+    "defaultTitle": "Srivana Villa | Villa Sewa Tahunan di Dalung, Bali",
+    "defaultDescription": "Villa privat siap huni untuk sewa tahunan di Dalung, Bali. Srivana Villa menawarkan hunian tropis modern dengan kolam renang pribadi."
   },
   "nav": {
     "home": "Beranda",
@@ -55,15 +55,15 @@
       "title": "Tempat untuk *Melambat*, Ruang untuk *Merasa Pulang.*",
       "text": "Villa privat siap huni di Dalung, Bali, tempat kenyamanan modern bertemu keindahan hidup tropis.",
       "ctaPrimary": "Jelajahi Villa Kami",
-      "ctaSecondary": "Kenali Srivanna",
+      "ctaSecondary": "Kenali Srivana",
       "scroll": "Gulir",
       "alt": "Placeholder: tampak luar villa saat senja"
     },
     "about": {
-      "label": "Tentang Srivanna",
+      "label": "Tentang Srivana",
       "title": "Tempat Berlindung *Privat* Anda di Bali.",
-      "text": "Rasakan kenyamanan villa yang dirancang dengan penuh perhatian, dikelilingi kehangatan suasana tropis. Srivanna Villa menawarkan hunian siap huni yang ramah, lengkap dengan kolam renang pribadi dan halaman berpagar, tempat untuk menetap, melepas penat, dan merasa pulang.",
-      "cta": "Kenali Srivanna",
+      "text": "Rasakan kenyamanan villa yang dirancang dengan penuh perhatian, dikelilingi kehangatan suasana tropis. Srivana Villa menawarkan hunian siap huni yang ramah, lengkap dengan kolam renang pribadi dan halaman berpagar, tempat untuk menetap, melepas penat, dan merasa pulang.",
+      "cta": "Kenali Srivana",
       "alt1": "Placeholder: arsitektur villa",
       "alt2": "Placeholder: detail taman tropis"
     },
@@ -82,7 +82,7 @@
       "lease": "Sewa tahunan"
     },
     "why": {
-      "label": "Mengapa Srivanna",
+      "label": "Mengapa Srivana",
       "title": "*Detail* yang Membuat Bedanya.",
       "items": [
         {
@@ -121,7 +121,7 @@
     },
     "gallery": {
       "label": "Galeri",
-      "title": "Sekilas *Srivanna.*",
+      "title": "Sekilas *Srivana.*",
       "cta": "Lihat galeri lengkap",
       "filterLabel": "Saring foto",
       "categories": {
@@ -146,12 +146,12 @@
     "location": {
       "label": "Lokasi",
       "title": "Kenali *Dalung*, Bali.",
-      "text": "Srivanna Villa berlokasi di Dalung, Bali. Temukan alamat dan petunjuk arah di bawah ini.",
+      "text": "Srivana Villa berlokasi di Dalung, Bali. Temukan alamat dan petunjuk arah di bawah ini.",
       "address": "Alamat",
       "nearby": "Tempat di sekitar",
       "nearbyTbc": "Tempat di sekitar akan ditambahkan setelah terkonfirmasi.",
       "directions": "Petunjuk Arah",
-      "mapTitle": "Peta lokasi Srivanna Villa"
+      "mapTitle": "Peta lokasi Srivana Villa"
     },
     "finalCta": {
       "title": "Hunian Anda di Bali *Menanti.*",
@@ -162,14 +162,14 @@
   },
   "villasPage": {
     "metaTitle": "Villa Sewa Tahunan di Dalung, Bali",
-    "metaDescription": "Jelajahi villa privat Srivanna Villa untuk sewa tahunan di Dalung, Bali. Hubungi tim kami melalui WhatsApp atau telepon.",
+    "metaDescription": "Jelajahi villa privat Srivana Villa untuk sewa tahunan di Dalung, Bali. Hubungi tim kami melalui WhatsApp atau telepon.",
     "label": "Villa Kami",
     "title": "Villa privat di *Dalung*, Bali.",
     "text": "Setiap villa memiliki karakter sendiri dan suasana yang nyaman dan privat. Pilih salah satu untuk melihat detailnya, lalu hubungi kami untuk menanyakan ketersediaan atau menjadwalkan survei lokasi."
   },
   "villa": {
     "metaTitle": "{name} | Villa Sewa Tahunan di Dalung, Bali",
-    "metaDescription": "{name} di Srivanna Villa, Dalung, Bali, tersedia untuk sewa tahunan. Hubungi tim kami melalui WhatsApp atau telepon.",
+    "metaDescription": "{name} di Srivana Villa, Dalung, Bali, tersedia untuk sewa tahunan. Hubungi tim kami melalui WhatsApp atau telepon.",
     "back": "Semua villa",
     "breadcrumb": "Villa",
     "overview": "Ringkasan",
@@ -228,14 +228,14 @@
   },
   "pages": {
     "about": {
-      "metaTitle": "Tentang Srivanna Villa | Villa Tropis Modern di Dalung, Bali",
-      "metaDescription": "Srivanna Villa menawarkan villa privat untuk sewa tahunan di Dalung, Bali, tempat desain modern bertemu kehangatan hidup tropis.",
+      "metaTitle": "Tentang Srivana Villa | Villa Tropis Modern di Dalung, Bali",
+      "metaDescription": "Srivana Villa menawarkan villa privat untuk sewa tahunan di Dalung, Bali, tempat desain modern bertemu kehangatan hidup tropis.",
       "label": "Tentang Kami",
       "title": "Seni Hidup *Tropis.*",
       "storyLabel": "Cerita Kami",
       "storyTitle": "Tempat untuk *melambat.*",
       "paragraphs": [
-        "Srivanna Villa adalah rangkaian villa privat untuk sewa tahunan di Dalung, Bali, yang dibangun di atas satu gagasan sederhana: rumah seharusnya terasa tidak terburu-buru.",
+        "Srivana Villa adalah rangkaian villa privat untuk sewa tahunan di Dalung, Bali, yang dibangun di atas satu gagasan sederhana: rumah seharusnya terasa tidak terburu-buru.",
         "Kami memadukan desain kontemporer dengan kehangatan suasana tropis, agar tinggal di sini terasa nyaman, privat, dan mudah.",
         "Dari pesan pertama hingga hari Anda mulai menempati, tim kami hadir agar prosesnya terasa personal."
       ],
@@ -243,14 +243,14 @@
       "valuesTitle": "Keramahan yang tenang dan *penuh perhatian.*",
       "ctaTitle": "Kenali *villa kami.*",
       "cta": "Jelajahi Villa Kami",
-      "imageAlt": "Placeholder: arsitektur Srivanna Villa"
+      "imageAlt": "Placeholder: arsitektur Srivana Villa"
     },
     "experiences": {
-      "metaTitle": "Pengalaman | Srivanna Villa, Dalung Bali",
-      "metaDescription": "Sekilas keseharian di Srivanna Villa, Dalung, Bali: hidup tropis, interior yang nyaman, dan waktu untuk bersantai.",
+      "metaTitle": "Pengalaman | Srivana Villa, Dalung Bali",
+      "metaDescription": "Sekilas keseharian di Srivana Villa, Dalung, Bali: hidup tropis, interior yang nyaman, dan waktu untuk bersantai.",
       "label": "Pengalaman",
       "title": "Momen yang *Layak* Dikenang.",
-      "text": "Sekilas keseharian di Srivanna. Layanan di setiap villa akan dikonfirmasi oleh tim kami.",
+      "text": "Sekilas keseharian di Srivana. Layanan di setiap villa akan dikonfirmasi oleh tim kami.",
       "notice": "Berdasarkan katalog properti. Hal di luar yang tercantum dikonfirmasi oleh tim kami.",
       "cta": "Tanya Tim Kami",
       "items": [
@@ -277,30 +277,30 @@
       ]
     },
     "gallery": {
-      "metaTitle": "Galeri | Srivanna Villa, Dalung Bali",
-      "metaDescription": "Foto Srivanna Villa di Dalung, Bali: eksterior, interior, kamar tidur, kamar mandi, dan kolam renang.",
+      "metaTitle": "Galeri | Srivana Villa, Dalung Bali",
+      "metaDescription": "Foto Srivana Villa di Dalung, Bali: eksterior, interior, kamar tidur, kamar mandi, dan kolam renang.",
       "label": "Galeri",
-      "title": "Sekilas *Srivanna.*",
+      "title": "Sekilas *Srivana.*",
       "text": "Foto villa dan lingkungan sekitarnya."
     },
     "location": {
       "metaTitle": "Lokasi | Villa di Dalung, Bali",
-      "metaDescription": "Temukan Srivanna Villa di Dalung, Bali. Alamat, peta, dan petunjuk arah.",
+      "metaDescription": "Temukan Srivana Villa di Dalung, Bali. Alamat, peta, dan petunjuk arah.",
       "label": "Lokasi",
       "title": "Kenali *Dalung*, Bali.",
-      "text": "Srivanna Villa berlokasi di Dalung, Bali. Temukan alamat, peta, dan petunjuk arah di bawah ini."
+      "text": "Srivana Villa berlokasi di Dalung, Bali. Temukan alamat, peta, dan petunjuk arah di bawah ini."
     },
     "faq": {
-      "metaTitle": "FAQ | Srivanna Villa, Dalung Bali",
-      "metaDescription": "Jawaban atas pertanyaan umum tentang menyewa villa di Srivanna Villa, Dalung, Bali.",
+      "metaTitle": "FAQ | Srivana Villa, Dalung Bali",
+      "metaDescription": "Jawaban atas pertanyaan umum tentang menyewa villa di Srivana Villa, Dalung, Bali.",
       "label": "FAQ",
       "title": "Pertanyaan Anda, *terjawab.*",
       "text": "Tidak menemukan yang Anda cari? Kirim pesan kepada kami di WhatsApp.",
       "cta": "Tanya via WhatsApp",
       "items": [
         {
-          "q": "Di mana Srivanna Villa berada?",
-          "a": "Srivanna Villa berada di Dalung, Bali, Indonesia. Alamat lengkap dan peta ada di halaman Lokasi."
+          "q": "Di mana Srivana Villa berada?",
+          "a": "Srivana Villa berada di Dalung, Bali, Indonesia. Alamat lengkap dan peta ada di halaman Lokasi."
         },
         {
           "q": "Bagaimana cara menanyakan sewa?",
@@ -333,8 +333,8 @@
       ]
     },
     "contact": {
-      "metaTitle": "Kontak | Srivanna Villa, Dalung Bali",
-      "metaDescription": "Hubungi Srivanna Villa di Dalung, Bali melalui WhatsApp atau telepon untuk menanyakan sewa tahunan.",
+      "metaTitle": "Kontak | Srivana Villa, Dalung Bali",
+      "metaDescription": "Hubungi Srivana Villa di Dalung, Bali melalui WhatsApp atau telepon untuk menanyakan sewa tahunan.",
       "label": "Kontak",
       "title": "Mari rencanakan *kepindahan Anda.*",
       "text": "Cara tercepat menghubungi kami adalah WhatsApp atau telepon. Sampaikan kapan Anda ingin mulai menempati, dan kami akan membagikan ketersediaan serta ketentuan sewa.",

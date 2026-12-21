@@ -3,7 +3,7 @@
  * Every value marked PLACEHOLDER must be replaced with confirmed information.
  */
 export const site = {
-  name: "Srivanna Villa",
+  name: "Srivana Villa",
   /** PLACEHOLDER: replace with the production domain. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com",
   /** Owner-supplied number, international format, digits only (0812... -> 62812...). */
@@ -14,7 +14,7 @@ export const site = {
   /** PLACEHOLDER */
   email: "hello@example.com",
   /** PLACEHOLDER */
-  instagram: { handle: "srivannavilla", url: "https://www.instagram.com/srivannavilla/" },
+  instagram: { handle: "srivanavilla", url: "https://www.instagram.com/srivanavilla/" },
   address: {
     street: "Perumahan Pesona Dalung No. C.1, Jalan Pandu",
     locality: "Desa Dalung, Kuta Utara, Badung",

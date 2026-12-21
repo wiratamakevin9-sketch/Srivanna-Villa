@@ -1,4 +1,4 @@
-# Srivanna Villa website
+# Srivana Villa website
 
 Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · Framer Motion · Lucide. Fully static, English (default) and Indonesian.
 

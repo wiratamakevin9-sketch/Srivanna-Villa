@@ -16,7 +16,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ lang: string }
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 90, background: "#34483D", color: "#F8F6F1" }}>
         <div style={{ fontSize: 26, letterSpacing: 8, color: "#D6BB98", textTransform: "uppercase" }}>Dalung · Bali</div>
-        <div style={{ fontSize: 120, marginTop: 24, fontFamily: "serif" }}>Srivanna Villa</div>
+        <div style={{ fontSize: 120, marginTop: 24, fontFamily: "serif" }}>Srivana Villa</div>
         <div style={{ fontSize: 40, marginTop: 16, color: "#E9E1D4", fontFamily: "serif", fontStyle: "italic" }}>{tagline}</div>
       </div>
     ),

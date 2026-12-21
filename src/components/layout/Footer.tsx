@@ -64,7 +64,7 @@ export function Footer({
       </div>
       <div className="border-t border-offwhite/10">
         <div className="container-page flex flex-col items-start justify-between gap-4 py-6 text-sm text-beige/85 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Srivanna Villa. {f.rights}</p>
+          <p>© {new Date().getFullYear()} Srivana Villa. {f.rights}</p>
           <LanguageSwitcher locale={locale} label={nav.languageFooter} activeClass="text-gold-light" />
         </div>
       </div>

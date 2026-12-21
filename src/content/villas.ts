@@ -54,9 +54,9 @@ const overview: L10n = {
 const base = { bedrooms: 1, bathrooms: null, maxGuests: null, sizeSqm: null, facilities, highlights, overview, shortDescription: description, placeholder: true };
 
 export const villas: Villa[] = [
-  { ...base, slug: "srivanna-1", name: "Srivanna 1", image: photos.pool_terrace.src, imageAlt: photos.pool_terrace.alt },
-  { ...base, slug: "srivanna-2", name: "Srivanna 2", image: photos.glass_windows.src, imageAlt: photos.glass_windows.alt },
-  { ...base, slug: "srivanna-3", name: "Srivanna 3", image: photos.living_kitchen.src, imageAlt: photos.living_kitchen.alt },
+  { ...base, slug: "srivana-1", name: "Srivana 1", image: photos.pool_terrace.src, imageAlt: photos.pool_terrace.alt },
+  { ...base, slug: "srivana-2", name: "Srivana 2", image: photos.glass_windows.src, imageAlt: photos.glass_windows.alt },
+  { ...base, slug: "srivana-3", name: "Srivana 3", image: photos.living_kitchen.src, imageAlt: photos.living_kitchen.alt },
 ];
 
 /** Data access is isolated here so a CMS can replace it later. */

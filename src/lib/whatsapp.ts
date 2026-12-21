@@ -13,7 +13,7 @@ const TBC: Record<Locale, string> = { en: "To be confirmed", id: "Akan dikonfirm
 const templates: Record<Locale, (d: Required<Record<keyof BookingDetails, string>>) => string> = {
   en: (d) =>
     [
-      "Hello Srivanna Villa!",
+      "Hello Srivana Villa!",
       "I am interested in renting a villa on an annual lease.",
       `Villa: ${d.villaName}`,
       `Planned move-in: ${d.startDate}`,
@@ -23,7 +23,7 @@ const templates: Record<Locale, (d: Required<Record<keyof BookingDetails, string
     ].join("\n"),
   id: (d) =>
     [
-      "Halo Srivanna Villa!",
+      "Halo Srivana Villa!",
       "Saya tertarik untuk menyewa villa secara tahunan.",
       `Villa: ${d.villaName}`,
       `Rencana mulai sewa: ${d.startDate}`,
