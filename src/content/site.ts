@@ -9,6 +9,8 @@ export const site = {
   /** Owner-supplied number, international format, digits only (0812... -> 62812...). */
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "6281237554063",
   whatsappConfirmed: true,
+  /** Phone number as shown on the site (same line as WhatsApp). */
+  phoneDisplay: "0812-3755-4063",
   /** PLACEHOLDER */
   email: "hello@example.com",
   /** PLACEHOLDER */

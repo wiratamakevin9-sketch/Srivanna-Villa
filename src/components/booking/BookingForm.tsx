@@ -1,6 +1,7 @@
 "use client";
 import { useMemo, useState } from "react";
-import { buildWhatsAppUrl } from "@/lib/whatsapp";
+import { site } from "@/content/site";
+import { buildPhoneUrl, buildWhatsAppUrl } from "@/lib/whatsapp";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
@@ -9,20 +10,19 @@ const fmt = (v: string, locale: Locale) =>
 
 /** Collects optional dates/guests and builds the pre-filled WhatsApp link. No availability is implied. */
 export function BookingForm({
-  locale, villaName, maxGuests, t, villaOptions, villaLabel, noPreference, title,
+  locale, villaName, t, villaOptions, villaLabel, noPreference, title,
 }: {
-  locale: Locale; villaName?: string; maxGuests?: number | null; t: Dictionary["villa"];
+  locale: Locale; villaName?: string; t: Dictionary["villa"];
   /** When given, shows a villa selector (used on the Contact page). */
   villaOptions?: string[]; villaLabel?: string; noPreference?: string; title?: string;
 }) {
   const [villa, setVilla] = useState("");
-  const [checkIn, setCheckIn] = useState("");
-  const [checkOut, setCheckOut] = useState("");
-  const [guests, setGuests] = useState("");
+  const [startDate, setStartDate] = useState("");
+  const [occupants, setOccupants] = useState("");
 
   const href = useMemo(
-    () => buildWhatsAppUrl(locale, { villaName: villaName ?? villa, checkIn: fmt(checkIn, locale), checkOut: fmt(checkOut, locale), guests }),
-    [locale, villaName, villa, checkIn, checkOut, guests],
+    () => buildWhatsAppUrl(locale, { villaName: villaName ?? villa, startDate: fmt(startDate, locale), occupants }),
+    [locale, villaName, villa, startDate, occupants],
   );
   const field = "mt-2 w-full border border-forest/30 bg-offwhite px-4 py-3 text-charcoal focus:border-forest";
 
@@ -38,20 +38,18 @@ export function BookingForm({
             </select>
           </label>
         )}
-        <label className="eyebrow block text-forest">{t.checkIn}
-          <input type="date" value={checkIn} onChange={(e) => setCheckIn(e.target.value)} className={`${field} font-sans normal-case tracking-normal`} />
+        <label className="eyebrow block text-forest">{t.startDate}
+          <input type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} className={`${field} font-sans normal-case tracking-normal`} />
         </label>
-        <label className="eyebrow block text-forest">{t.checkOut}
-          <input type="date" value={checkOut} min={checkIn || undefined} onChange={(e) => setCheckOut(e.target.value)} className={`${field} font-sans normal-case tracking-normal`} />
-        </label>
-        <label className="eyebrow block text-forest">{t.guests}
-          <input type="number" inputMode="numeric" min={1} max={maxGuests ?? undefined} value={guests} onChange={(e) => setGuests(e.target.value)} className={`${field} font-sans normal-case tracking-normal`} />
+        <label className="eyebrow block text-forest">{t.occupants}
+          <input type="number" inputMode="numeric" min={1} value={occupants} onChange={(e) => setOccupants(e.target.value)} className={`${field} font-sans normal-case tracking-normal`} />
         </label>
       </div>
       <a href={href} target="_blank" rel="noopener noreferrer" className="eyebrow mt-8 block bg-forest px-7 py-4 text-center text-offwhite transition-colors duration-500 hover:bg-charcoal">
         {t.send}
       </a>
       <p className="mt-4 text-sm text-charcoal/75">{t.formNote}</p>
+      <a href={buildPhoneUrl()} className="mt-4 inline-block text-sm text-forest underline underline-offset-4 hover:text-gold-deep">{t.call}: {site.phoneDisplay}</a>
     </form>
   );
 }

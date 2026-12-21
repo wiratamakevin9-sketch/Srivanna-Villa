@@ -3,9 +3,9 @@ import type { Locale } from "@/i18n/config";
 
 export interface BookingDetails {
   villaName?: string;
-  checkIn?: string;
-  checkOut?: string;
-  guests?: number | string;
+  /** Planned move-in date, already formatted for display. */
+  startDate?: string;
+  occupants?: number | string;
 }
 
 const TBC: Record<Locale, string> = { en: "To be confirmed", id: "Akan dikonfirmasi" };
@@ -14,23 +14,21 @@ const templates: Record<Locale, (d: Required<Record<keyof BookingDetails, string
   en: (d) =>
     [
       "Hello Srivanna Villa!",
-      "I am interested in making a reservation.",
+      "I am interested in renting a villa on an annual lease.",
       `Villa: ${d.villaName}`,
-      `Check-in: ${d.checkIn}`,
-      `Check-out: ${d.checkOut}`,
-      `Guests: ${d.guests}`,
-      "Could you please share the availability and rates?",
+      `Planned move-in: ${d.startDate}`,
+      `Number of occupants: ${d.occupants}`,
+      "Could you please share the availability and lease details?",
       "Thank you!",
     ].join("\n"),
   id: (d) =>
     [
       "Halo Srivanna Villa!",
-      "Saya tertarik untuk melakukan reservasi.",
+      "Saya tertarik untuk menyewa villa secara tahunan.",
       `Villa: ${d.villaName}`,
-      `Check-in: ${d.checkIn}`,
-      `Check-out: ${d.checkOut}`,
-      `Jumlah tamu: ${d.guests}`,
-      "Mohon informasi ketersediaan dan tarifnya.",
+      `Rencana mulai sewa: ${d.startDate}`,
+      `Jumlah penghuni: ${d.occupants}`,
+      "Mohon informasi ketersediaan dan ketentuan sewanya.",
       "Terima kasih!",
     ].join("\n"),
 };
@@ -40,10 +38,14 @@ export function buildBookingMessage(locale: Locale, details: BookingDetails = {}
     v === undefined || String(v).trim() === "" ? TBC[locale] : String(v).trim();
   return templates[locale]({
     villaName: fill(details.villaName),
-    checkIn: fill(details.checkIn),
-    checkOut: fill(details.checkOut),
-    guests: fill(details.guests),
+    startDate: fill(details.startDate),
+    occupants: fill(details.occupants),
   });
+}
+
+/** tel: link for the same number used for WhatsApp. */
+export function buildPhoneUrl(): string {
+  return `tel:+${site.whatsappNumber.replace(/\D/g, "")}`;
 }
 
 /** Builds a wa.me link with a properly URL-encoded pre-filled message. */

@@ -1,4 +1,6 @@
 import { Reveal } from "@/components/ui/Reveal";
+import { Button } from "@/components/ui/Button";
+import { buildPhoneUrl } from "@/lib/whatsapp";
 import { BookingCTA } from "@/components/booking/BookingCTA";
 import { rich } from "@/lib/rich";
 import type { Locale } from "@/i18n/config";
@@ -11,7 +13,10 @@ export function FinalCTA({ locale, t, disclaimer }: { locale: Locale; t: Diction
         <span aria-hidden className="hairline mx-auto" />
         <h2 className="display mx-auto mt-8 max-w-4xl !text-offwhite">{rich(t.title, "text-gold-light")}</h2>
         <p className="mx-auto mt-8 max-w-xl text-lg text-beige/90">{t.text}</p>
-        <BookingCTA locale={locale} label={t.cta} variant="light" className="mt-10" />
+        <div className="mt-10 flex flex-wrap justify-center gap-4">
+          <BookingCTA locale={locale} label={t.cta} variant="light" />
+          <Button external={false} href={buildPhoneUrl()} variant="ghost-light">{t.call}</Button>
+        </div>
         <p className="mt-6 text-sm text-beige/85">{disclaimer}</p>
       </Reveal>
     </section>

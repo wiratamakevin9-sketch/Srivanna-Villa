@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { MessageCircle, Mail, Camera, MapPin } from "lucide-react";
+import { MessageCircle, Phone, Mail, Camera, MapPin } from "lucide-react";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { buildMetadata } from "@/lib/seo";
-import { buildWhatsAppUrl } from "@/lib/whatsapp";
+import { buildPhoneUrl, buildWhatsAppUrl } from "@/lib/whatsapp";
 import { getVillas } from "@/content/villas";
 import { site } from "@/content/site";
 import { PageHeader } from "@/components/ui/PageHeader";
@@ -26,6 +26,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
   const a = site.address;
   const rows = [
     { icon: MessageCircle, label: t.whatsapp, value: t.whatsappCta, href: buildWhatsAppUrl(lang), external: true },
+    { icon: Phone, label: t.phone, value: site.phoneDisplay, href: buildPhoneUrl() },
     { icon: Mail, label: t.email, value: site.email, href: `mailto:${site.email}` },
     { icon: Camera, label: t.instagram, value: `@${site.instagram.handle}`, href: site.instagram.url, external: true },
     { icon: MapPin, label: t.address, value: `${a.street}, ${a.locality}, ${a.region}, ${a.country}` },

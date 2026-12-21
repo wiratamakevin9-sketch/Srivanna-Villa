@@ -42,7 +42,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         <Header locale={lang} t={dict.nav} />
         <main id="main">{children}</main>
         <Footer locale={lang} dict={dict} whatsappUrl={waUrl} />
-        <BookingChrome locale={lang} floatingLabel={dict.booking.floating} stickyLabel={dict.booking.stickyLabel} villaStickyLabel={dict.villa.sticky} cta={dict.booking.bookNow} />
+        <BookingChrome locale={lang} floatingLabel={dict.booking.floating} stickyLabel={dict.booking.stickyLabel} villaStickyLabel={dict.villa.sticky} cta={dict.booking.bookNow} callLabel={dict.booking.call} />
       </body>
     </html>
   );

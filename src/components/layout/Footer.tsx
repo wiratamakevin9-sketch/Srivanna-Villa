@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { site } from "@/content/site";
+import { buildPhoneUrl } from "@/lib/whatsapp";
 import { localePath } from "@/lib/paths";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -45,6 +46,9 @@ export function Footer({
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="hover:text-offwhite">
                 {f.whatsapp}
               </a>
+            </li>
+            <li>
+              <a href={buildPhoneUrl()} className="hover:text-offwhite">{site.phoneDisplay}</a>
             </li>
             <li>
               <a href={`mailto:${site.email}`} className="hover:text-offwhite">{site.email}</a>

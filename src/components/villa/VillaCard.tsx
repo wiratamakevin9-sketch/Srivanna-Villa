@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BedDouble, Users } from "lucide-react";
+import { BedDouble, CalendarRange } from "lucide-react";
 import { Photo } from "@/components/ui/Photo";
 import { Button } from "@/components/ui/Button";
 import { BookingCTA } from "@/components/booking/BookingCTA";
@@ -30,9 +30,8 @@ export function VillaCard({
             <dd>{villa.bedrooms ?? t.tbc} <span className="text-charcoal/75">{villa.bedrooms === 1 ? t.bedroom : t.bedrooms}</span></dd>
           </div>
           <div className="flex items-center gap-2">
-            <Users size={18} strokeWidth={1.25} aria-hidden className="text-gold" />
-            <dt className="sr-only">{t.guests}</dt>
-            <dd>{villa.maxGuests ?? t.tbc} <span className="text-charcoal/75">{t.guests}</span></dd>
+            <CalendarRange size={18} strokeWidth={1.25} aria-hidden className="text-gold" />
+            <dd>{t.lease}</dd>
           </div>
         </dl>
         <p className="mt-4 text-sm text-charcoal/75">

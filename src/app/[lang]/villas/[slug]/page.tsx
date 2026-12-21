@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BedDouble, Bath, Users, Ruler, Check } from "lucide-react";
+import { BedDouble, Bath, CalendarRange, Ruler, Check } from "lucide-react";
 import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { buildMetadata } from "@/lib/seo";
@@ -54,7 +54,7 @@ export default async function VillaPage({ params }: PageProps<"/[lang]/villas/[s
   const stats = [
     { icon: BedDouble, label: villa.bedrooms === 1 ? t.bedroom : t.bedrooms, value: villa.bedrooms },
     { icon: Bath, label: t.bathrooms, value: villa.bathrooms },
-    { icon: Users, label: t.maxGuests, value: villa.maxGuests },
+    { icon: CalendarRange, label: t.leaseLabel, value: t.leaseValue },
     { icon: Ruler, label: t.size, value: villa.sizeSqm ? `${villa.sizeSqm} ${t.sqm}` : null },
   ];
 
@@ -103,7 +103,7 @@ export default async function VillaPage({ params }: PageProps<"/[lang]/villas/[s
           </Reveal>
           {/* 11. Booking */}
           <aside className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
-            <BookingForm locale={lang} villaName={villa.name} maxGuests={villa.maxGuests} t={t} />
+            <BookingForm locale={lang} villaName={villa.name} t={t} />
           </aside>
         </div>
       </section>
