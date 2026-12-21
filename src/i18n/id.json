@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "siteName": "Srivanna Villa",
+    "defaultTitle": "Srivanna Villa | Villa Privat di Dalung, Bali",
+    "defaultDescription": "Pelarian tropis yang privat di jantung Bali. Srivanna Villa menawarkan akomodasi villa bergaya tropis modern di Dalung, Bali."
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang Kami",
+    "villas": "Villa",
+    "experiences": "Pengalaman",
+    "gallery": "Galeri",
+    "location": "Lokasi",
+    "faq": "FAQ",
+    "contact": "Kontak",
+    "book": "Pesan Sekarang",
+    "menu": "Menu",
+    "close": "Tutup",
+    "skip": "Lompat ke konten",
+    "language": "Bahasa",
+    "languageMenu": "Bahasa (menu)",
+    "languageFooter": "Bahasa (footer)"
+  },
+  "brand": {
+    "concept": "Seni Hidup Tropis",
+    "tagline": "Tempat untuk Melambat, Ruang untuk Merasa Pulang.",
+    "support": "Pelarian tropis yang privat di jantung Bali.",
+    "footerBlurb": "Pelarian tropis yang privat di Dalung, Bali, tempat kenyamanan modern bertemu kehangatan hidup tropis."
+  },
+  "footer": {
+    "explore": "Jelajahi",
+    "contact": "Kontak",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "instagram": "Instagram",
+    "location": "Lokasi",
+    "rights": "Hak cipta dilindungi."
+  },
+  "booking": {
+    "floating": "Chat via WhatsApp",
+    "bookNow": "Pesan Sekarang",
+    "bookYourStay": "Pesan Menginap Anda",
+    "stickyLabel": "Tanyakan ketersediaan",
+    "disclaimer": "Ketersediaan dan tarif dikonfirmasi oleh tim kami melalui WhatsApp.",
+    "tbc": "Akan dikonfirmasi"
+  },
+  "placeholder": {
+    "image": "Foto sementara",
+    "notice": "Konten placeholder. Akan diganti dengan informasi properti yang telah dikonfirmasi.",
+    "credits": "Kredit foto",
+    "creditsTitle": "Kredit *foto* sementara",
+    "creditsText": "Sampai foto asli Srivanna Villa siap, situs ini memakai foto stok berlisensi terbuka. Foto-foto ini bukan foto Srivanna Villa. Setiap foto dikreditkan di bawah ini.",
+    "creditsSource": "Sumber",
+    "creditsLicense": "Lisensi",
+    "creditsBy": "Foto"
+  },
+  "home": {
+    "hero": {
+      "label": "Pelarian Tropis yang Privat",
+      "title": "Tempat untuk *Melambat*, Ruang untuk *Merasa Pulang.*",
+      "text": "Temukan pelarian tropis yang privat di Dalung, Bali, tempat kenyamanan modern bertemu keindahan hidup tropis.",
+      "ctaPrimary": "Jelajahi Villa Kami",
+      "ctaSecondary": "Kenali Srivanna",
+      "scroll": "Gulir",
+      "alt": "Placeholder: tampak luar villa saat senja"
+    },
+    "about": {
+      "label": "Tentang Srivanna",
+      "title": "Tempat Berlindung *Privat* Anda di Bali.",
+      "text": "Rasakan kenyamanan villa yang dirancang dengan penuh perhatian, dikelilingi kehangatan suasana tropis. Srivanna Villa adalah ruang yang ramah untuk melepas penat, kembali terhubung, dan menciptakan kenangan yang berarti.",
+      "cta": "Kenali Srivanna",
+      "alt1": "Placeholder: arsitektur villa",
+      "alt2": "Placeholder: detail taman tropis"
+    },
+    "villas": {
+      "label": "Villa Kami",
+      "title": "Temukan Tempat Menginap yang *Pas.*",
+      "text": "Jelajahi koleksi villa privat kami. Masing-masing memiliki karakter sendiri dan suasana nyaman untuk liburan Anda di Bali.",
+      "bedrooms": "Kamar tidur",
+      "guests": "Maks. tamu",
+      "facilities": "Fasilitas",
+      "view": "Lihat Detail",
+      "book": "Pesan Sekarang",
+      "tbc": "Menyusul",
+      "facilityTbc": "Fasilitas akan dikonfirmasi",
+      "viewAll": "Semua villa"
+    },
+    "why": {
+      "label": "Mengapa Srivanna",
+      "title": "*Detail* yang Membuat Bedanya.",
+      "items": [
+        {
+          "icon": "lock",
+          "title": "Ruang Privat",
+          "text": "Menginap di villa yang mengutamakan ketenangan dan privasi."
+        },
+        {
+          "icon": "leaf",
+          "title": "Desain Tropis Modern",
+          "text": "Arsitektur kontemporer dengan material alami dan nuansa hijau."
+        },
+        {
+          "icon": "sofa",
+          "title": "Kenyamanan yang Dipikirkan",
+          "text": "Ruang yang dirancang untuk beristirahat dan menikmati pagi yang tenang."
+        },
+        {
+          "icon": "chat",
+          "title": "Pemesanan yang Personal",
+          "text": "Berbicara langsung dengan tim kami melalui WhatsApp."
+        }
+      ]
+    },
+    "experiences": {
+      "label": "Pengalaman",
+      "title": "Momen yang *Layak* Dikenang.",
+      "cta": "Jelajahi pengalaman",
+      "items": [
+        "Hidup Tropis",
+        "Kolam Renang Privat",
+        "Interior yang Nyaman",
+        "Relaksasi",
+        "Pengalaman Bersantap"
+      ]
+    },
+    "gallery": {
+      "label": "Galeri",
+      "title": "Sekilas *Srivanna.*",
+      "cta": "Lihat galeri lengkap",
+      "filterLabel": "Saring foto",
+      "categories": {
+        "all": "Semua",
+        "exterior": "Eksterior",
+        "interior": "Interior",
+        "bedroom": "Kamar Tidur",
+        "bathroom": "Kamar Mandi",
+        "pool": "Kolam Renang"
+      },
+      "open": "Buka gambar",
+      "close": "Tutup",
+      "prev": "Gambar sebelumnya",
+      "next": "Gambar berikutnya",
+      "counter": "Gambar {n} dari {total}"
+    },
+    "testimonials": {
+      "label": "Cerita Tamu",
+      "title": "Kenangan yang *Tercipta* di Sini.",
+      "placeholder": "Ulasan tamu akan ditampilkan di sini setelah ulasan terverifikasi tersedia."
+    },
+    "location": {
+      "label": "Lokasi",
+      "title": "Kenali *Dalung*, Bali.",
+      "text": "Srivanna Villa berlokasi di Dalung, Bali. Temukan alamat dan petunjuk arah di bawah ini.",
+      "address": "Alamat",
+      "nearby": "Tempat di sekitar",
+      "nearbyTbc": "Tempat di sekitar akan ditambahkan setelah terkonfirmasi.",
+      "directions": "Petunjuk Arah",
+      "mapTitle": "Peta lokasi Srivanna Villa"
+    },
+    "finalCta": {
+      "title": "Pelarian Bali Anda *Menanti.*",
+      "text": "Jadikan menginap Anda berikutnya berkesan. Hubungi tim kami untuk mengetahui ketersediaan dan merencanakan kunjungan Anda.",
+      "cta": "Pesan Menginap Anda"
+    }
+  },
+  "villasPage": {
+    "metaTitle": "Villa Privat di Dalung, Bali",
+    "metaDescription": "Jelajahi villa privat Srivanna Villa di Dalung, Bali. Hubungi tim kami melalui WhatsApp untuk menanyakan ketersediaan dan tarif.",
+    "label": "Villa Kami",
+    "title": "Villa privat di *Dalung*, Bali.",
+    "text": "Setiap villa memiliki karakter sendiri dan suasana yang nyaman dan privat. Pilih salah satu untuk melihat detailnya, lalu kirim pesan untuk menanyakan tanggal menginap Anda."
+  },
+  "villa": {
+    "metaTitle": "{name} | Villa Privat di Dalung, Bali",
+    "metaDescription": "{name} di Srivanna Villa, Dalung, Bali. Hubungi tim kami melalui WhatsApp untuk menanyakan ketersediaan dan tarif.",
+    "back": "Semua villa",
+    "breadcrumb": "Villa",
+    "overview": "Ringkasan",
+    "overviewTbc": "Deskripsi lengkap villa akan ditambahkan setelah dikonfirmasi.",
+    "bedrooms": "Kamar tidur",
+    "bathrooms": "Kamar mandi",
+    "maxGuests": "Maksimal tamu",
+    "size": "Luas",
+    "sqm": "m²",
+    "tbc": "Akan dikonfirmasi",
+    "bedBath": "Kamar Tidur & Kamar Mandi",
+    "bedBathTbc": "Detail kamar tidur dan kamar mandi akan ditambahkan setelah dikonfirmasi.",
+    "capacity": "Kapasitas tamu",
+    "facilities": "Fasilitas",
+    "facilitiesTbc": "Daftar fasilitas akan ditambahkan setelah dikonfirmasi.",
+    "highlights": "Keunggulan Villa",
+    "highlightsTbc": "Keunggulan villa akan ditambahkan setelah dikonfirmasi.",
+    "gallery": "Galeri",
+    "location": "Lokasi",
+    "faqTitle": "Pertanyaan yang Sering Diajukan",
+    "faqs": [
+      {
+        "q": "Bagaimana cara menanyakan ketersediaan dan tarif?",
+        "a": "Kirim pesan melalui WhatsApp berisi tanggal menginap dan jumlah tamu. Tim kami akan membalas dengan informasi ketersediaan dan tarif."
+      },
+      {
+        "q": "Apakah pemesanan terkonfirmasi otomatis?",
+        "a": "Tidak. Situs ini tidak menampilkan ketersediaan langsung dan tidak mengonfirmasi reservasi. Menginap Anda baru terkonfirmasi setelah tim kami membalas langsung kepada Anda."
+      },
+      {
+        "q": "Jam berapa check-in dan check-out?",
+        "a": "Tim kami akan mengonfirmasi jam check-in dan check-out saat Anda menanyakan."
+      },
+      {
+        "q": "Berapa banyak tamu yang dapat menginap?",
+        "a": "Kapasitas maksimal ditetapkan untuk setiap villa. Silakan tanyakan kepada tim kami untuk rombongan Anda."
+      }
+    ],
+    "enquire": "Tanyakan Villa Ini",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Jumlah tamu",
+    "send": "Kirim Pertanyaan via WhatsApp",
+    "formNote": "Ini akan membuka WhatsApp dengan data Anda yang sudah terisi. Ketersediaan dan tarif dikonfirmasi oleh tim kami.",
+    "bookNow": "Pesan Sekarang",
+    "sticky": "Tanya villa ini"
+  },
+  "pages": {
+    "about": {
+      "metaTitle": "Tentang Srivanna Villa | Villa Tropis Modern di Dalung, Bali",
+      "metaDescription": "Srivanna Villa adalah penginapan villa privat di Dalung, Bali, tempat desain modern bertemu kehangatan hidup tropis.",
+      "label": "Tentang Kami",
+      "title": "Seni Hidup *Tropis.*",
+      "storyLabel": "Cerita Kami",
+      "storyTitle": "Tempat untuk *melambat.*",
+      "paragraphs": [
+        "Srivanna Villa adalah penginapan villa privat di Dalung, Bali, yang lahir dari satu gagasan sederhana: liburan seharusnya terasa tidak terburu-buru.",
+        "Kami memadukan desain kontemporer dengan kehangatan suasana tropis, agar setiap kunjungan terasa nyaman, privat, dan mudah.",
+        "Dari pesan pertama hingga pagi terakhir Anda, tim kami hadir agar masa menginap Anda terasa personal."
+      ],
+      "valuesLabel": "Yang Kami Pedulikan",
+      "valuesTitle": "Keramahan yang tenang dan *penuh perhatian.*",
+      "ctaTitle": "Kenali *villa kami.*",
+      "cta": "Jelajahi Villa Kami",
+      "imageAlt": "Placeholder: arsitektur Srivanna Villa"
+    },
+    "experiences": {
+      "metaTitle": "Pengalaman | Srivanna Villa, Dalung Bali",
+      "metaDescription": "Sekilas ritme menginap di Srivanna Villa, Dalung, Bali: hidup tropis, interior yang nyaman, dan waktu untuk bersantai.",
+      "label": "Pengalaman",
+      "title": "Momen yang *Layak* Dikenang.",
+      "text": "Sekilas ritme menginap di Srivanna. Layanan di setiap villa akan dikonfirmasi oleh tim kami.",
+      "notice": "Deskripsi bersifat umum dan akan diperbarui setelah layanan dan fasilitas dikonfirmasi.",
+      "cta": "Tanya Tim Kami",
+      "items": [
+        {
+          "name": "Hidup Tropis",
+          "text": "Kehijauan, material alami, dan suasana tropis yang tenang."
+        },
+        {
+          "name": "Kolam Renang Privat",
+          "text": "Tempat menyegarkan diri dan bersantai. Detail kolam akan dikonfirmasi."
+        },
+        {
+          "name": "Interior yang Nyaman",
+          "text": "Ruang yang dirancang dengan cermat untuk beristirahat."
+        },
+        {
+          "name": "Relaksasi",
+          "text": "Pagi yang lambat dan malam yang tenang, jauh dari keramaian."
+        },
+        {
+          "name": "Pengalaman Bersantap",
+          "text": "Pilihan bersantap akan dikonfirmasi. Silakan tanyakan kepada tim kami."
+        }
+      ]
+    },
+    "gallery": {
+      "metaTitle": "Galeri | Srivanna Villa, Dalung Bali",
+      "metaDescription": "Foto Srivanna Villa di Dalung, Bali: eksterior, interior, kamar tidur, kamar mandi, dan kolam renang.",
+      "label": "Galeri",
+      "title": "Sekilas *Srivanna.*",
+      "text": "Foto villa dan lingkungan sekitarnya. Bingkai placeholder ditampilkan sampai foto properti ditambahkan."
+    },
+    "location": {
+      "metaTitle": "Lokasi | Villa di Dalung, Bali",
+      "metaDescription": "Temukan Srivanna Villa di Dalung, Bali. Alamat, peta, dan petunjuk arah.",
+      "label": "Lokasi",
+      "title": "Kenali *Dalung*, Bali.",
+      "text": "Srivanna Villa berlokasi di Dalung, Bali. Temukan alamat, peta, dan petunjuk arah di bawah ini."
+    },
+    "faq": {
+      "metaTitle": "FAQ | Srivanna Villa, Dalung Bali",
+      "metaDescription": "Jawaban atas pertanyaan umum tentang pemesanan dan menginap di Srivanna Villa, Dalung, Bali.",
+      "label": "FAQ",
+      "title": "Pertanyaan Anda, *terjawab.*",
+      "text": "Tidak menemukan yang Anda cari? Kirim pesan kepada kami di WhatsApp.",
+      "cta": "Tanya via WhatsApp",
+      "items": [
+        {
+          "q": "Di mana Srivanna Villa berada?",
+          "a": "Srivanna Villa berada di Dalung, Bali, Indonesia. Alamat lengkap dan peta ada di halaman Lokasi."
+        },
+        {
+          "q": "Bagaimana cara memesan?",
+          "a": "Pemesanan dilakukan langsung. Kirim pesan melalui WhatsApp berisi villa pilihan, tanggal, dan jumlah tamu."
+        },
+        {
+          "q": "Apakah ketersediaan ditampilkan secara langsung?",
+          "a": "Tidak. Tim kami memeriksa ketersediaan dan membalas dengan tarif. Menginap Anda baru terkonfirmasi setelah Anda mendapat balasan langsung dari kami."
+        },
+        {
+          "q": "Jam berapa check-in dan check-out?",
+          "a": "Tim kami akan mengonfirmasi jam check-in dan check-out saat Anda menanyakan."
+        },
+        {
+          "q": "Berapa tamu yang dapat ditampung setiap villa?",
+          "a": "Kapasitas ditetapkan per villa. Silakan tanyakan kepada tim kami untuk rombongan Anda."
+        },
+        {
+          "q": "Apakah situs ini tersedia dalam bahasa Indonesia?",
+          "a": "Ya. Gunakan pilihan EN / ID di menu untuk mengganti bahasa."
+        }
+      ]
+    },
+    "contact": {
+      "metaTitle": "Kontak | Srivanna Villa, Dalung Bali",
+      "metaDescription": "Hubungi Srivanna Villa di Dalung, Bali melalui WhatsApp untuk menanyakan ketersediaan dan tarif.",
+      "label": "Kontak",
+      "title": "Mari rencanakan *menginap Anda.*",
+      "text": "Cara tercepat menghubungi kami adalah WhatsApp. Sampaikan tanggal Anda dan kami akan membagikan ketersediaan serta tarif.",
+      "whatsapp": "WhatsApp",
+      "whatsappCta": "Hubungi via WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "address": "Alamat",
+      "formTitle": "Kirim Pertanyaan",
+      "villa": "Villa",
+      "noPreference": "Tidak ada preferensi"
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "siteName": "Srivanna Villa",
+    "defaultTitle": "Srivanna Villa | Private Villa in Dalung, Bali",
+    "defaultDescription": "A private tropical escape in the heart of Bali. Srivanna Villa offers modern tropical villa accommodation in Dalung, Bali."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "villas": "Villas",
+    "experiences": "Experiences",
+    "gallery": "Gallery",
+    "location": "Location",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "book": "Book Now",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "language": "Language",
+    "languageMenu": "Language (menu)",
+    "languageFooter": "Language (footer)"
+  },
+  "brand": {
+    "concept": "The Art of Tropical Living",
+    "tagline": "A Place to Slow Down, A Space to Belong.",
+    "support": "A private tropical escape in the heart of Bali.",
+    "footerBlurb": "A private tropical escape in Dalung, Bali, where modern comfort meets the warmth of tropical living."
+  },
+  "footer": {
+    "explore": "Explore",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "instagram": "Instagram",
+    "location": "Location",
+    "rights": "All rights reserved."
+  },
+  "booking": {
+    "floating": "Chat on WhatsApp",
+    "bookNow": "Book Now",
+    "bookYourStay": "Book Your Stay",
+    "stickyLabel": "Ask about availability",
+    "disclaimer": "Availability and rates are confirmed by our team via WhatsApp.",
+    "tbc": "To be confirmed"
+  },
+  "placeholder": {
+    "image": "Temporary photo",
+    "notice": "Placeholder content. To be replaced with confirmed property information.",
+    "credits": "Photo credits",
+    "creditsTitle": "Temporary *photo* credits",
+    "creditsText": "Until Srivanna Villa's own photography is ready, this website uses openly licensed stock photos. They do not show Srivanna Villa. Each is credited below.",
+    "creditsSource": "Source",
+    "creditsLicense": "License",
+    "creditsBy": "Photo"
+  },
+  "home": {
+    "hero": {
+      "label": "A Private Tropical Escape",
+      "title": "A Place to *Slow Down*, A Space to *Belong.*",
+      "text": "Discover a private tropical escape in Dalung, Bali, where modern comfort meets the beauty of tropical living.",
+      "ctaPrimary": "Explore Our Villas",
+      "ctaSecondary": "Discover Srivanna",
+      "scroll": "Scroll",
+      "alt": "Placeholder: villa exterior at golden hour"
+    },
+    "about": {
+      "label": "About Srivanna",
+      "title": "Your Private *Sanctuary* in Bali.",
+      "text": "Experience the comfort of a thoughtfully designed villa, surrounded by the warmth of tropical living. Srivanna Villa offers a welcoming space to unwind, reconnect, and create meaningful memories.",
+      "cta": "Discover Srivanna",
+      "alt1": "Placeholder: villa architecture",
+      "alt2": "Placeholder: tropical garden detail"
+    },
+    "villas": {
+      "label": "Our Villas",
+      "title": "Find Your *Perfect* Stay.",
+      "text": "Explore our collection of private villas, each offering its own character and a comfortable setting for your Bali getaway.",
+      "bedrooms": "Bedrooms",
+      "guests": "Max guests",
+      "facilities": "Facilities",
+      "view": "View Details",
+      "book": "Book Now",
+      "tbc": "TBC",
+      "facilityTbc": "Facilities to be confirmed",
+      "viewAll": "All villas"
+    },
+    "why": {
+      "label": "Why Srivanna",
+      "title": "The *Details* Make the Difference.",
+      "items": [
+        {
+          "icon": "lock",
+          "title": "Private Space",
+          "text": "A villa stay centred on quiet and privacy."
+        },
+        {
+          "icon": "leaf",
+          "title": "Modern Tropical Design",
+          "text": "Contemporary architecture shaped by natural materials and greenery."
+        },
+        {
+          "icon": "sofa",
+          "title": "Thoughtful Comfort",
+          "text": "Considered spaces made for rest and slow mornings."
+        },
+        {
+          "icon": "chat",
+          "title": "Personal Booking Experience",
+          "text": "Speak directly with our team on WhatsApp."
+        }
+      ]
+    },
+    "experiences": {
+      "label": "Experiences",
+      "title": "Moments *Worth* Remembering.",
+      "cta": "Explore experiences",
+      "items": [
+        "Tropical Living",
+        "Private Pool",
+        "Comfortable Interiors",
+        "Relaxation",
+        "Dining Experience"
+      ]
+    },
+    "gallery": {
+      "label": "Gallery",
+      "title": "A *Glimpse* of Srivanna.",
+      "cta": "View full gallery",
+      "filterLabel": "Filter photos",
+      "categories": {
+        "all": "All",
+        "exterior": "Exterior",
+        "interior": "Interior",
+        "bedroom": "Bedroom",
+        "bathroom": "Bathroom",
+        "pool": "Pool"
+      },
+      "open": "Open image",
+      "close": "Close",
+      "prev": "Previous image",
+      "next": "Next image",
+      "counter": "Image {n} of {total}"
+    },
+    "testimonials": {
+      "label": "Guest Stories",
+      "title": "Memories *Made* Here.",
+      "placeholder": "Guest reviews will appear here once verified reviews are available."
+    },
+    "location": {
+      "label": "Location",
+      "title": "Discover *Dalung*, Bali.",
+      "text": "Srivanna Villa is set in Dalung, Bali. Find the address and directions below.",
+      "address": "Address",
+      "nearby": "Nearby attractions",
+      "nearbyTbc": "Nearby places will be added once confirmed.",
+      "directions": "Get Directions",
+      "mapTitle": "Map showing the location of Srivanna Villa"
+    },
+    "finalCta": {
+      "title": "Your Bali Escape *Awaits.*",
+      "text": "Make your next stay memorable. Connect with our team to discover availability and plan your stay.",
+      "cta": "Book Your Stay"
+    }
+  },
+  "villasPage": {
+    "metaTitle": "Private Villas in Dalung, Bali",
+    "metaDescription": "Explore the private villas at Srivanna Villa in Dalung, Bali. Contact our team on WhatsApp to ask about availability and rates.",
+    "label": "Our Villas",
+    "title": "Private villas in *Dalung*, Bali.",
+    "text": "Each villa has its own character and a comfortable, private setting. Choose one to see the details, then message us to ask about your dates."
+  },
+  "villa": {
+    "metaTitle": "{name} | Private Villa in Dalung, Bali",
+    "metaDescription": "{name} at Srivanna Villa, Dalung, Bali. Message our team on WhatsApp to ask about availability and rates.",
+    "back": "All villas",
+    "breadcrumb": "Villas",
+    "overview": "Overview",
+    "overviewTbc": "The full villa description will be added once confirmed.",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "maxGuests": "Maximum guests",
+    "size": "Size",
+    "sqm": "m²",
+    "tbc": "To be confirmed",
+    "bedBath": "Bedrooms & Bathrooms",
+    "bedBathTbc": "Bedroom and bathroom details will be added once confirmed.",
+    "capacity": "Guest capacity",
+    "facilities": "Facilities & Amenities",
+    "facilitiesTbc": "The facilities list will be added once confirmed.",
+    "highlights": "Villa Highlights",
+    "highlightsTbc": "Highlights will be added once confirmed.",
+    "gallery": "Gallery",
+    "location": "Location",
+    "faqTitle": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How do I check availability and rates?",
+        "a": "Send us a message on WhatsApp with your dates and number of guests. Our team will reply with availability and rates."
+      },
+      {
+        "q": "Is my booking confirmed automatically?",
+        "a": "No. This website does not show live availability or confirm reservations. Your stay is confirmed only after our team replies to you directly."
+      },
+      {
+        "q": "What are the check-in and check-out times?",
+        "a": "Our team will confirm check-in and check-out times when you enquire."
+      },
+      {
+        "q": "How many guests can stay?",
+        "a": "Maximum capacity is set for each villa. Please ask our team to confirm for your group."
+      }
+    ],
+    "enquire": "Enquire About This Villa",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Guests",
+    "send": "Send Enquiry on WhatsApp",
+    "formNote": "This opens WhatsApp with your details filled in. Availability and rates are confirmed by our team.",
+    "bookNow": "Book Now",
+    "sticky": "Ask about this villa"
+  },
+  "pages": {
+    "about": {
+      "metaTitle": "About Srivanna Villa | Modern Tropical Villa in Dalung, Bali",
+      "metaDescription": "Srivanna Villa is a private villa stay in Dalung, Bali, where modern design meets the warmth of tropical living.",
+      "label": "About Us",
+      "title": "The Art of *Tropical* Living.",
+      "storyLabel": "Our Story",
+      "storyTitle": "A place to *slow down.*",
+      "paragraphs": [
+        "Srivanna Villa is a private villa stay in Dalung, Bali, created around a simple idea: a holiday should feel unhurried.",
+        "We pair contemporary design with the warmth of the tropics, so that every stay feels comfortable, private and easy.",
+        "From your first message to your last morning, our team is here to make your stay personal."
+      ],
+      "valuesLabel": "What We Care About",
+      "valuesTitle": "Quiet, *considered* hospitality.",
+      "ctaTitle": "Meet the *villas.*",
+      "cta": "Explore Our Villas",
+      "imageAlt": "Placeholder: Srivanna Villa architecture"
+    },
+    "experiences": {
+      "metaTitle": "Experiences | Srivanna Villa, Dalung Bali",
+      "metaDescription": "A look at the rhythm of a stay at Srivanna Villa in Dalung, Bali: tropical living, comfortable interiors and time to relax.",
+      "label": "Experiences",
+      "title": "Moments *Worth* Remembering.",
+      "text": "A look at the rhythm of a stay at Srivanna. What is offered at each villa will be confirmed by our team.",
+      "notice": "Descriptions are general and will be updated once services and facilities are confirmed.",
+      "cta": "Ask Our Team",
+      "items": [
+        {
+          "name": "Tropical Living",
+          "text": "Greenery, natural materials and a calm tropical setting."
+        },
+        {
+          "name": "Private Pool",
+          "text": "A place to cool off and unwind. Pool details are to be confirmed."
+        },
+        {
+          "name": "Comfortable Interiors",
+          "text": "Thoughtfully designed rooms made for rest."
+        },
+        {
+          "name": "Relaxation",
+          "text": "Slow mornings and quiet evenings, away from the rush."
+        },
+        {
+          "name": "Dining Experience",
+          "text": "Dining options are to be confirmed. Please ask our team."
+        }
+      ]
+    },
+    "gallery": {
+      "metaTitle": "Gallery | Srivanna Villa, Dalung Bali",
+      "metaDescription": "Photographs of Srivanna Villa in Dalung, Bali: exteriors, interiors, bedrooms, bathrooms and pool.",
+      "label": "Gallery",
+      "title": "A *Glimpse* of Srivanna.",
+      "text": "Photographs of the villas and their surroundings. Placeholder frames are shown until the property photography is added."
+    },
+    "location": {
+      "metaTitle": "Location | Villa in Dalung, Bali",
+      "metaDescription": "Find Srivanna Villa in Dalung, Bali. Address, map and directions.",
+      "label": "Location",
+      "title": "Discover *Dalung*, Bali.",
+      "text": "Srivanna Villa is set in Dalung, Bali. Find the address, map and directions below."
+    },
+    "faq": {
+      "metaTitle": "FAQ | Srivanna Villa, Dalung Bali",
+      "metaDescription": "Answers to common questions about booking and staying at Srivanna Villa in Dalung, Bali.",
+      "label": "FAQ",
+      "title": "Questions, *answered.*",
+      "text": "Can't find what you need? Message us on WhatsApp.",
+      "cta": "Ask on WhatsApp",
+      "items": [
+        {
+          "q": "Where is Srivanna Villa?",
+          "a": "Srivanna Villa is in Dalung, Bali, Indonesia. The full address and a map are on the Location page."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Booking is direct. Send us a message on WhatsApp with your preferred villa, dates and number of guests."
+        },
+        {
+          "q": "Do you show live availability?",
+          "a": "No. Our team checks availability and replies with rates. A stay is confirmed only after you hear back from us directly."
+        },
+        {
+          "q": "What are the check-in and check-out times?",
+          "a": "Our team will confirm check-in and check-out times when you enquire."
+        },
+        {
+          "q": "How many guests can each villa host?",
+          "a": "Capacity is set per villa. Please ask our team to confirm for your group."
+        },
+        {
+          "q": "Is the website available in Indonesian?",
+          "a": "Yes. Use the EN / ID switch in the menu to change language."
+        }
+      ]
+    },
+    "contact": {
+      "metaTitle": "Contact | Srivanna Villa, Dalung Bali",
+      "metaDescription": "Contact Srivanna Villa in Dalung, Bali on WhatsApp to ask about availability and rates.",
+      "label": "Contact",
+      "title": "Let's plan your *stay.*",
+      "text": "The quickest way to reach us is WhatsApp. Tell us your dates and we will share availability and rates.",
+      "whatsapp": "WhatsApp",
+      "whatsappCta": "Message Us on WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "address": "Address",
+      "formTitle": "Send an Enquiry",
+      "villa": "Villa",
+      "noPreference": "No preference"
+    }
+  }
+}
