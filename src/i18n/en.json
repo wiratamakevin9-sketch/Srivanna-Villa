@@ -83,7 +83,8 @@
       "book": "Book Now",
       "tbc": "TBC",
       "facilityTbc": "Facilities to be confirmed",
-      "viewAll": "All villas"
+      "viewAll": "All villas",
+      "bedroom": "Bedroom"
     },
     "why": {
       "label": "Why Srivanna",
@@ -218,7 +219,8 @@
     "send": "Send Enquiry on WhatsApp",
     "formNote": "This opens WhatsApp with your details filled in. Availability and rates are confirmed by our team.",
     "bookNow": "Book Now",
-    "sticky": "Ask about this villa"
+    "sticky": "Ask about this villa",
+    "bedroom": "Bedroom"
   },
   "pages": {
     "about": {

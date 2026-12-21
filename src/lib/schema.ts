@@ -22,7 +22,7 @@ export function lodgingBusinessSchema(locale: Locale, description: string) {
     areaServed: "Dalung, Bali, Indonesia",
     address: {
       "@type": "PostalAddress",
-      ...(real ? { streetAddress: site.address.street } : {}),
+      ...(site.addressConfirmed ? { streetAddress: site.address.street } : {}),
       addressLocality: site.address.locality,
       addressRegion: site.address.region,
       addressCountry: "ID",

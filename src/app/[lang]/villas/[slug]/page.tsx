@@ -52,7 +52,7 @@ export default async function VillaPage({ params }: PageProps<"/[lang]/villas/[s
   const photos = gallery.slice(idx, idx + 6).concat(gallery).slice(0, 6);
 
   const stats = [
-    { icon: BedDouble, label: t.bedrooms, value: villa.bedrooms },
+    { icon: BedDouble, label: villa.bedrooms === 1 ? t.bedroom : t.bedrooms, value: villa.bedrooms },
     { icon: Bath, label: t.bathrooms, value: villa.bathrooms },
     { icon: Users, label: t.maxGuests, value: villa.maxGuests },
     { icon: Ruler, label: t.size, value: villa.sizeSqm ? `${villa.sizeSqm} ${t.sqm}` : null },

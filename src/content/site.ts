@@ -13,14 +13,17 @@ export const site = {
   /** PLACEHOLDER */
   instagram: { handle: "srivannavilla", url: "https://www.instagram.com/srivannavilla/" },
   address: {
-    /** PLACEHOLDER: replace with the actual street address. */
-    street: "Address to be confirmed",
-    locality: "Dalung",
+    street: "Perumahan Pesona Dalung No. C.1, Jalan Pandu",
+    locality: "Desa Dalung",
     region: "Bali",
     country: "Indonesia",
   },
-  /** PLACEHOLDER: replace with the Google Maps embed URL of the villa. */
-  mapEmbedUrl: "https://www.google.com/maps?q=Dalung,+Bali,+Indonesia&output=embed",
-  mapDirectionsUrl: "https://www.google.com/maps/search/?api=1&query=Dalung%2C+Bali%2C+Indonesia",
+  /** Embed is address-based (no API key). Check the pin; swap for the exact place embed from Google Maps > Share > Embed a map. */
+  mapEmbedUrl:
+    "https://www.google.com/maps?q=Perumahan+Pesona+Dalung+C.1,+Jalan+Pandu,+Dalung,+Bali,+Indonesia&output=embed",
+  /** Owner-supplied Google Maps link. */
+  mapDirectionsUrl: "https://maps.app.goo.gl/MuHVnP9oNNL3CpbE8",
+  /** Street address confirmed by the owner. */
+  addressConfirmed: true,
   isPlaceholder: true,
 } as const;

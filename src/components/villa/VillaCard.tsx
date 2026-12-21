@@ -27,7 +27,7 @@ export function VillaCard({
           <div className="flex items-center gap-2">
             <BedDouble size={18} strokeWidth={1.25} aria-hidden className="text-gold" />
             <dt className="sr-only">{t.bedrooms}</dt>
-            <dd>{villa.bedrooms ?? t.tbc} <span className="text-charcoal/75">{t.bedrooms}</span></dd>
+            <dd>{villa.bedrooms ?? t.tbc} <span className="text-charcoal/75">{villa.bedrooms === 1 ? t.bedroom : t.bedrooms}</span></dd>
           </div>
           <div className="flex items-center gap-2">
             <Users size={18} strokeWidth={1.25} aria-hidden className="text-gold" />

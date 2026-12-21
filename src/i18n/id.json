@@ -83,7 +83,8 @@
       "book": "Pesan Sekarang",
       "tbc": "Menyusul",
       "facilityTbc": "Fasilitas akan dikonfirmasi",
-      "viewAll": "Semua villa"
+      "viewAll": "Semua villa",
+      "bedroom": "Kamar tidur"
     },
     "why": {
       "label": "Mengapa Srivanna",
@@ -218,7 +219,8 @@
     "send": "Kirim Pertanyaan via WhatsApp",
     "formNote": "Ini akan membuka WhatsApp dengan data Anda yang sudah terisi. Ketersediaan dan tarif dikonfirmasi oleh tim kami.",
     "bookNow": "Pesan Sekarang",
-    "sticky": "Tanya villa ini"
+    "sticky": "Tanya villa ini",
+    "bedroom": "Kamar tidur"
   },
   "pages": {
     "about": {
